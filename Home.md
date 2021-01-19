@@ -18,14 +18,13 @@ The project does provide ease of use to user in order to create or edit a new or
 
 ### **Built With**
 * Microsoft Visual Studio
-* SQLLite
+* MSSql
 
 ### Installation
 
 * Install the setup of the program by using [download](https://drive.google.com/file/d/166aNhJtWSRLo3ckuJj9jsDycQJGuvXo1/view?usp=sharing) link.
 * Uygulamayı kullanmak için C: dosyasına kaydedilmiş olan Syllabus isimli klasörü masaüstüne taşıyıp Syllabus klasörünün içinden Syllabus.exeyi çalıştırmalıyız.
 * Syllabus dosyasını masaüstüne taşırken yönetici izinleriyle ilgili bir pencere açılacaktır ordan yönetici iznini onayladıktan sonra uygulamayı çalıştırabilirsiniz. Uygulamayı çalıştırmak için syllabus isimli klasörün içindeki syllabus.exe dosyasına tıklayınız
-
 * For using the program user needs to move the file in C:/ProgramFiles/Syllabus file to Desktop in order to use without any read error. And user need to run the Syllabus.exe that inside of the file which has been moved.
 
 
